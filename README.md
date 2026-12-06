@@ -67,4 +67,6 @@ This project was created to practice and improve frontend development skills, pa
 
 ---
 
-*This project is created for educational and practice purposes only. It is not affiliated with or endorsed by Amazon.*
+## Disclaimer
+
+*This project is created for educational and learning purposes only. It is not affiliated with or endorsed by Amazon.*
