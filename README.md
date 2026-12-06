@@ -65,4 +65,6 @@ This project was created to practice and improve frontend development skills, pa
 
 **Biswadip Das** (GitHub Username: Biswa04)
 
+---
+
 *This project is created for educational and practice purposes only. It is not affiliated with or endorsed by Amazon.*
